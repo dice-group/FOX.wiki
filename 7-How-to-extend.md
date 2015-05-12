@@ -1,4 +1,4 @@
-## Extend with a Named Entity Recognition (NER) tool
+## with a Named Entity Recognition (NER) tool
 
 To extend FOX with a NER tool, the package `org.aksw.fox.tools.ner` is of interest. 
 
@@ -11,4 +11,15 @@ It is important that the NER tool supports the same NE types as all the other to
 
 For example implementations take a look at the existing tools.
 
+## with a Named Entity Disambiguation  (NED) tool
+
+... todo
+
+## with a Relation Extraction (RE) tool
+
+... todo
+
+## with a Training Data Reader
+
+... todo
  
