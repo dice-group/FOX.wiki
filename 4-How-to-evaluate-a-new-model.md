@@ -19,4 +19,6 @@ With the value of `org.aksw.fox.CrossValidation.runs` you are able to set up how
 
 Edit the `./validate.sh` file to set the input data you like to use and run the script.
 
-After that, you should have a folder `eval` containing at least two files for your current chosen classifier. The bigger file contains the classification for each repeat and for each fold. The smaller file contains the values in total for each repeat. 
+After that, you should have a folder `eval` containing at least two files for your current chosen classifier. The bigger file contains the classification for each repeat and for each fold. The smaller file contains the values in total for each repeat. In many cases the smaller file is of interest.
+
+To calculate measures (recall, precision, f-score) there is a script `measures.sh`. Change the script to your needs (i.e.: input and output file). It will write a file with the measures. To run the script, the 'fox.properties' files has to be the same as in the experiment. 
